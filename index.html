@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Billing System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Restaurant Billing System</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="manage-menu.html">Manage Menu</a>
+            <a href="sales-report.html">Sales Report</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="menu-section">
+                <h2>Menu</h2>
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Menu items will be dynamically loaded here -->
+                </div>
+            </div>
+
+            <div class="cart-section">
+                <div class="cart-header">
+                    <h2>Cart</h2>
+                    <button class="btn-clear" id="clearCart">Clear Cart</button>
+                </div>
+                <div class="cart-items" id="cartItems">
+                    <p class="empty-cart">Your cart is empty</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="total-section">
+                        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+                    </div>
+                    <div class="cart-actions">
+                        <button class="btn-primary" id="printBill">Print Bill</button>
+                        <button class="btn-primary" id="payNow">Pay Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Payment</h2>
+            <div id="qrCodeContainer"></div>
+            <div id="orderDetails"></div>
+            <button class="btn-primary" id="confirmPayment">Confirm Payment</button>
+        </div>
+    </div>
+
+    <!-- Print Receipt (hidden, for printing) -->
+    <div id="printReceipt" class="print-receipt">
+        <div class="receipt-header">
+            <h2>Restaurant Billing System</h2>
+            <p id="receiptDate"></p>
+            <p id="receiptOrderId"></p>
+        </div>
+        <div class="receipt-items" id="receiptItems"></div>
+        <div class="receipt-footer">
+            <h3>Total: ₹<span id="receiptTotal"></span></h3>
+            <p>Thank you for your visit!</p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Restaurant Billing System</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="manage-menu.html">Manage Menu</a>
+            <a href="sales-report.html">Sales Report</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="menu-management">
+                <h2>Manage Menu</h2>
+                
+                <div class="add-item-form">
+                    <h3 id="formTitle">Add New Item</h3>
+                    <form id="menuForm">
+                        <input type="hidden" id="itemId" value="">
+                        <div class="form-group">
+                            <label for="itemName">Item Name:</label>
+                            <input type="text" id="itemName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="itemPrice">Price (₹):</label>
+                            <input type="number" id="itemPrice" min="0" step="0.01" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="itemImage">Image:</label>
+                            <input type="file" id="itemImage" accept="image/*">
+                            <div id="imagePreview" class="image-preview"></div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary" id="submitBtn">Add Item</button>
+                            <button type="button" class="btn-secondary" id="cancelBtn" style="display: none;">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="menu-list">
+                    <h3>Menu Items</h3>
+                    <table id="menuTable">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Name</th>
+                                <th>Price</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="menuTableBody">
+                            <!-- Menu items will be dynamically loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/menu-manager.js"></script>
+</body>
+</html>
+

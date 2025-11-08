@@ -1,0 +1,6 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#deb887"/>
+  <rect x="60" y="80" width="80" height="40" rx="5" fill="#fff"/>
+  <text x="50%" y="50%" font-family="Arial" font-size="16" font-weight="bold" fill="#8b4513" text-anchor="middle" dy=".3em">Puttu</text>
+</svg>
+

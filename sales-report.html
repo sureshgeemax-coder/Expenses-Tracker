@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Report</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Restaurant Billing System</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="manage-menu.html">Manage Menu</a>
+            <a href="sales-report.html">Sales Report</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="sales-report">
+                <h2>Monthly Sales Report</h2>
+                
+                <div class="report-controls">
+                    <label for="monthSelector">Select Month:</label>
+                    <select id="monthSelector">
+                        <!-- Options will be dynamically generated -->
+                    </select>
+                </div>
+
+                <div class="report-content">
+                    <div class="report-card">
+                        <h3>Total Sales</h3>
+                        <p class="report-value">₹<span id="totalSales">0</span></p>
+                    </div>
+                    <div class="report-card">
+                        <h3>Number of Orders</h3>
+                        <p class="report-value"><span id="orderCount">0</span></p>
+                    </div>
+                </div>
+
+                <div class="report-table-container">
+                    <h3>Order Details</h3>
+                    <table id="ordersTable">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Date</th>
+                                <th>Items</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ordersTableBody">
+                            <!-- Orders will be dynamically loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/sales-report.js"></script>
+</body>
+</html>
+
